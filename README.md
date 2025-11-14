@@ -1,2 +1,2 @@
 # project
-holy molay doing ts last minute ;-;
+project for comp sci due sunday
